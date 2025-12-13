@@ -1,0 +1,70 @@
+# Build directories
+build/
+cmake-build-*/
+out/
+external/imgui/
+
+# IDE specific files
+.vscode/
+.history/
+.idea/
+*.swp
+*.swo
+*~
+
+# Compiled Object files
+*.o
+*.obj
+
+# Precompiled Headers
+*.gch
+*.pch
+
+# Compiled Dynamic libraries
+*.so
+*.dylib
+*.dll
+
+# Compiled Static libraries
+*.lai
+*.la
+*.a
+*.lib
+
+# Executables
+*.exe
+*.out
+*.app
+GameOfLife
+
+# CMake
+CMakeCache.txt
+CMakeFiles/
+cmake_install.cmake
+install_manifest.txt
+CTestTestfile.cmake
+compile_commands.json
+
+# Shader binaries
+shaders/*.spv
+
+# macOS
+.DS_Store
+*.dSYM/
+
+# Windows
+*.pdb
+*.ilk
+*.exp
+*.idb
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+# Vulkan validation layer logs
+vk_validation_layer*.txt
+
+# Backup files
+*.bak
+*.backup
